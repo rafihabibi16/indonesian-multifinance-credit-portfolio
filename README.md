@@ -2,8 +2,6 @@
 
 Interactive Streamlit dashboard for a synthetic Indonesian consumer-finance portfolio. Built as a Data Analyst internship portfolio project.
 
-> **Data disclaimer:** All records are synthetic and do not represent actual customers, contracts, branches, or a real finance company.
-
 ## Dashboard features
 
 - Portfolio KPIs: total disbursement, approval rate, delinquency rate, and NPL proxy (>90 days).
